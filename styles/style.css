@@ -1,0 +1,75 @@
+h3{
+  font-size: 50px;
+  color: white;
+}
+
+input{
+  width: 90%;
+  height: 100px;
+  margin: 25px;
+  border: 0;
+  border-radius: 25px;
+  font-size: 50px;
+}
+
+nav{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  width: 100%;
+  height: 125px;
+  gap: 50px;
+  background-color: #026be9;
+  position: fixed;
+  bottom: 0;
+}
+
+a{
+  color: black;
+  text-decoration-line: none;
+  font-size: 50px;
+}
+
+.header{
+  width: 100%;
+  height: 630px;
+  background-image: url("../header.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.new{
+  width: 25%;
+  height: 10%;
+  background-color: white;
+  color: black;
+  font-size: 40px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  margin: 0;
+  align-items: center;
+  text-align: center;
+}
+
+.new-game{
+  width: 100%;
+  height: 550px;
+  background-image: url("../ballrampage/header.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.results{
+  width: 100%;
+  font-size: 50px;
+}
+
