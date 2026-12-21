@@ -3,6 +3,17 @@ h3, p{
   color: black;
 }
 
+
+button{
+  width: 30%;
+  height: 100px;
+  color: white;
+  font-size: 50px;
+  background-color: green;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+
 input{
   width: 90%;
   height: 100px;
@@ -90,4 +101,25 @@ a{
   height: 180px;
   border-radius: 25px;
   margin: 5px;
+}
+
+.game-icon{
+  width: 300px;
+  height: 300px;
+  border-radius: 25px;
+  margin: 5px;
+}
+
+.h-screenshots{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  gap: 10px;
+}
+
+.screenshot{
+  width: 50%;
+  height: auto;
 }
