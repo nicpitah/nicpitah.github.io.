@@ -1,5 +1,18 @@
 const pages = [
-  {
+{
+    name: "Make It Over",
+    category: "Game",
+    file: "makeitover/game.html",
+    keywords: [
+      "make",
+      "over",
+      "nature",
+      "adventure",
+      "ai",
+      "daily"
+    ]
+  },
+{
     name: "Ball Rampage",
     category: "Game",
     file: "ballrampage/game.html",
