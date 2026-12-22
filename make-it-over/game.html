@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <link rel="stylesheet" href="../styles/style.css"/>
+  <title>Make It Over from Daily Games</title>
+</head>
+<body>
+  <!-- game -->
+  <div style="text-align:center;">
+    <img class="game-icon" src="icon.webp" alt="game-icon"/>
+    <h3>MAKE IT OVER</h3>
+    <p>Daily Games | Mobile Game | Age: 3+</p>
+    <a href="https://nicpitah-downloads.nicpitah.workers.dev/download?game=make-it-over">
+      <button>Download</button>
+    </a>
+    <p>
+      <span data-download-count="make-it-over">Loading... </span> visits
+    </p>
+  </div>
+
+  <!-- game -->
+  <div class="v-screenshots">
+    <img class="screenshot2" src="screenshot1.png" alt="screenshot1"/>
+    <img class="screenshot2" src="screenshot2.png" alt="screenshot2"/>
+  </div>
+  
+  <!-- ad -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4392799563450430"
+     crossorigin="anonymous"></script>
+<!-- nicpitah-store-ad -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4392799563450430"
+     data-ad-slot="3935890786"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+  
+  <!-- description -->
+  <h3>Description:</h3>
+  <p>
+    Are you ready to test your patience, precision, and climbing skills?
+    <br/>Welcome to Make It Over, an addictive physics-based climbing adventure where only you, your trusty hammer, and sheer determination stand between failure and the mountain summit!
+    <br/>Inspired by classic physics-based climbing challenges, Make It Over brings thrilling mechanics straight to your mobile device. Swing your hammer, hook onto jagged ledges, vault over impossible rubble, and conquer treacherous heights one calculated leap at a time. Every fall teaches a lesson—can you reach the ultimate peak?
+
+  </p>
+  
+  <!-- ad -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4392799563450430"
+     crossorigin="anonymous"></script>
+<!-- nicpitah-store-ad -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4392799563450430"
+     data-ad-slot="3935890786"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+  
+  <!-- click manager -->
+  <script>
+async function loadDownloadCounts() {
+  try {
+    const response = await fetch(
+      "https://nicpitah-downloads.nicpitah.workers.dev/stats"
+    );
+
+    const games = await response.json();
+
+    games.forEach(game => {
+      const element = document.querySelector(
+        `[data-download-count="${game.game_id}"]`
+      );
+
+      if (element) {
+        element.textContent =
+          game.total_downloads.toLocaleString();
+      }
+    });
+
+  } catch (error) {
+    console.error("Visits unavailable", error);
+  }
+}
+
+loadDownloadCounts();
+</script>
+</body>
+</html>
