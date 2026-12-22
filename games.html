@@ -3,28 +3,23 @@
 <html>
 <head>
   <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
-  <link rel="stylesheet" href="../styles/style.css"/>
-  <title>Ball Rampage from Nicpitah</title>
+  <link rel="stylesheet" href="styles/style.css"/>
+  <title>Games at Nicpitah Store</title>
 </head>
 <body>
-  <!-- game -->
-  <div style="text-align:center;">
-    <img class="game-icon" src="icon.png" alt="game-icon"/>
-    <h3>BALL RAMPAGE</h3>
-    <p>Nicpitah | Mobile Game | Age: 3+</p>
-    <a href="https://nicpitah-downloads.nicpitah.workers.dev/download?game=ball-rampage">
-      <button>Download</button>
-    </a>
-    <p>
-      <span data-download-count="ball-rampage">Loading... </span> visits
-    </p>
-  </div>
-
-  <!-- game -->
-  <div class="h-screenshots">
-    <img class="screenshot" src="screenshot1.jpg" alt="screenshot1"/>
-    <img class="screenshot" src="screenshot2.jpg" alt="screenshot2"/>
-  </div>
+  <!-- game header -->
+  <a href="ballrampage/game.html"><div class="new-game">
+    <h3 class="new">New Game</h3>
+  </div></a>
+  
+  <!-- ball rampage -->
+  <a href="ballrampage/game.html"><div class="listing">
+    <img class="icon" src="ballrampage/icon.png" alt="game icon"/>
+    <div>
+      <h3 class="listing-details">BALL RAMPAGE</h3>
+      <p class="listing-details">Nicpitah | Mobile Game | Age: 3+</p>
+    </div>
+  </div></a>
   
   <!-- ad -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4392799563450430"
@@ -39,54 +34,12 @@
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
-  
-  <!-- description -->
-  <h3>Description:</h3>
-  <p>
-    Guide a ball through blue blocks to reach the finish line, avoid explosive blocks, use quick escapes and dont get trapped at the top. Can you finish all levels?
-  </p>
-  
-  <!-- ad -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4392799563450430"
-     crossorigin="anonymous"></script>
-<!-- nicpitah-store-ad -->
-<ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-4392799563450430"
-     data-ad-slot="3935890786"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-  
-  <!-- click manager -->
-  <script>
-async function loadDownloadCounts() {
-  try {
-    const response = await fetch(
-      "https://nicpitah-downloads.nicpitah.workers.dev/stats"
-    );
-
-    const games = await response.json();
-
-    games.forEach(game => {
-      const element = document.querySelector(
-        `[data-download-count="${game.game_id}"]`
-      );
-
-      if (element) {
-        element.textContent =
-          game.total_downloads.toLocaleString();
-      }
-    });
-
-  } catch (error) {
-    console.error("Visits unavailable", error);
-  }
-}
-
-loadDownloadCounts();
-</script>
+  <!-- nav -->
+  <nav>
+    <a href="index.html"><h3>HOME</h3></a>
+    <h3><u>GAMES</u></h3>
+    <a href="books.html"><h3>BOOKS</h3></a>
+    <a href="about.html"><h3>ABOUT</h3></a>
+  </nav>
 </body>
 </html>
