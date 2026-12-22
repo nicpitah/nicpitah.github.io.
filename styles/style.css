@@ -69,7 +69,7 @@ a{
 .new-game{
   width: 100%;
   height: 550px;
-  background-image: url("../ballrampage/header.png");
+  background-image: url("../makeitover/header.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -119,7 +119,19 @@ a{
   gap: 10px;
 }
 
+.v-screenshots{
+  text-align: center;
+  width: 100%;
+  height: auto;
+  gap: 10px;
+}
+
 .screenshot{
   width: 50%;
+  height: auto;
+}
+
+.screenshot2{
+  width: 95%;
   height: auto;
 }
