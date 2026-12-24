@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <link rel="stylesheet" href="../styles/style.css"/>
+  <title>Eternal Frenemies: Return to Eternity from e11ed0rad0 studios</title>
+</head>
+<body>
+  <!-- game -->
+  <div style="text-align:center;">
+    <img class="game-icon" src="icon.png" alt="game-icon"/>
+    <h3>ETERNAL FRENEMIES: RETURN TO ETERNITY</h3>
+    <p>e11ed0rad0 studios | Browser Game | Age: 3+</p>
+    <a href="https://nicpitah-downloads.nicpitah.workers.dev/download?game=eternal-frenemies">
+      <button>Download</button>
+    </a>
+    <p>
+      <span data-download-count="eternal-frenemies">Loading... </span> visits
+    </p>
+  </div>
+
+  <!-- game -->
+  <div class="v-screenshots">
+    <img class="screenshot2" src="screenshot1.png" alt="screenshot1"/>
+    <img class="screenshot2" src="screenshot2.png" alt="screenshot2"/>
+  </div>
+  
+  <!-- ad -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4392799563450430"
+     crossorigin="anonymous"></script>
+<!-- nicpitah-store-ad -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4392799563450430"
+     data-ad-slot="3935890786"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+  
+  <!-- description -->
+  <h3>Description:</h3>
+  <p>
+    Eternal Frenemies: Return to Eternity is a free browser-based visual novel following Seraphia and Cocytus, two immortal lovers whose humanity is suddenly taken away. Explore their shared memories, uncover mysterious lore, and help them reunite through story choices.
+  </p>
+  <p>
+    The game features a CG gallery, unlockable minigame, achievement system, and a secret gallery for 100% completion. It combines fantasy, romance, and drama in an original indie story.
+  </p>
+  
+  <!-- ad -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4392799563450430"
+     crossorigin="anonymous"></script>
+<!-- nicpitah-store-ad -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4392799563450430"
+     data-ad-slot="3935890786"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+  
+  <!-- click manager -->
+  <script>
+async function loadDownloadCounts() {
+  try {
+    const response = await fetch(
+      "https://nicpitah-downloads.nicpitah.workers.dev/stats"
+    );
+
+    const games = await response.json();
+
+    games.forEach(game => {
+      const element = document.querySelector(
+        `[data-download-count="${game.game_id}"]`
+      );
+
+      if (element) {
+        element.textContent =
+          game.total_downloads.toLocaleString();
+      }
+    });
+
+  } catch (error) {
+    console.error("Visits unavailable", error);
+  }
+}
+
+loadDownloadCounts();
+</script>
+</body>
+</html>
