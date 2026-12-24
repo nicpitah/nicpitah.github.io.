@@ -1,5 +1,18 @@
 const pages = [
 {
+    name: "Eternal Frenemies: Return to Eternity",
+    category: "Game",
+    file: "eternalfrenemies/game.html",
+    keywords: [
+      "browser",
+      "eternal",
+      "frenemies",
+      "visual",
+      "noval",
+      "e11ed0rad0"
+    ]
+  },
+{
     name: "Make It Over",
     category: "Game",
     file: "makeitover/game.html",
